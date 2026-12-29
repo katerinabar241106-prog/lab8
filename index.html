@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apps — Создание сайтов</title>
+    <link rel="stylesheet" href="css/animate.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <img src="img/logo.png" alt="Apps" class="logo">
+                <button type="button" id="colorButton" class="btn">Сменить цвет</button>
+            </div>
+
+            <div class="header-flex">
+                <div class="header-content">
+                    <h1 class="animate__animated animate__fadeInDown">Мы Вам поможем,<br> даже если Вы этого не<br> хотите!</h1>
+                    <p>Наша компания сама создаст для Вас дизайн,<br> нарисует картинки и напишет код. Вам останется<br> только оплатить счет! 😃</p>
+                    <a href="#callback" class="btn pulse-btn">Готов заказать...</a>
+                </div>
+                <div class="header-image animate__animated animate__fadeInRight animate__slow">
+                    <img src="img/header-img.png" alt="Пример приложения на экране телефона">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Что Вам необходимо?</h2>
+            <div class="features-flex">
+                <div class="feature-card">
+                    <img src="img/f3.png" alt="" class="feature-icon pulse-icon">
+                    <h3>Что-то важное!</h3>
+                </div>
+                <div class="feature-card">
+                    <img src="img/f4.png" alt="" class="feature-icon pulse-icon">
+                    <h3>А может быть это?</h3>
+                </div>
+                <div class="feature-card">
+                    <img src="img/f5.png" alt="" class="feature-icon pulse-icon">
+                    <h3>Возможно, и это тоже!!!</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="form-section" id="callback">
+        <div class="container">
+            <h2 class="section-title">Форма заказа обратного звонка</h2>
+
+            <form class="contact-form" id="callbackForm">
+                <label>Ваше имя
+                    <input type="text" id="clientName" name="clientName" placeholder="Анна" required
+                           minlength="2" maxlength="50" pattern="[А-Яа-яЁёA-Za-z]+([ \-][А-Яа-яЁёA-Za-z]+)*"
+                           title="Введите имя буквами, можно с пробелом или дефисом">
+                </label>
+
+                <label>Электронная почта
+                    <input type="email" id="clientEmail" name="clientEmail" placeholder="anna@example.ru"
+                           required maxlength="100" pattern=".+@.+\..+" title="Пример адреса — anna@example.ru">
+                </label>
+
+                <label>Телефон без пробелов
+                    <input type="tel" id="phone" name="phone" placeholder="+79991234567 или 89991234567"
+                           required pattern="(\+7|8)[0-9]{10}" title="Введите +7 или 8 и ещё 10 цифр">
+                </label>
+
+                <label>Сообщение
+                    <textarea id="message" name="message" placeholder="Расскажите о вашей IT-боли (от 10 символов)"
+                              minlength="10" maxlength="500" required></textarea>
+                </label>
+
+                <button type="submit" class="btn btn-form">Спасите мой бизнес!</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="form-section site-section">
+        <div class="container">
+            <h2 class="section-title">Заявка на разработку сайта</h2>
+
+            <!-- novalidate отключает проверку браузера -->
+            <form class="contact-form" id="siteForm" novalidate>
+                <label>Название проекта
+                    <input type="text" id="project" name="project" placeholder="Кофейня на углу">
+                </label>
+
+                <label>Электронная почта
+                    <input type="email" id="siteEmail" name="siteEmail" placeholder="anna@example.ru">
+                </label>
+
+                <label>Количество страниц
+                    <input type="number" id="pages" name="pages" placeholder="От 1 до 100">
+                </label>
+
+                <button type="submit" class="btn btn-form">Оставить заявку</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© Все на этом сайте защищено</p>
+        </div>
+    </footer>
+
+</body>
+</html>
